@@ -1,0 +1,3 @@
+
+DROP INDEX idx_deliverable_tracking_campaign_influencer;
+DROP TABLE deliverable_tracking;
